@@ -1,3 +1,5 @@
+![Tern](https://github.com/vmware/tern/blob/master/docs/img/tern_logo.png)
+
 # What is Tern
 Tools like Docker make it easy to build and distribute linux containers that run microservices. Typically, a container is built by running instructions in a Dockerfile. The assumption, however, is that the Dockerfile is the software bill of materials existing within the distributed containers, when in fact it is simply a list of instructions to install and run software components. This is troublesome from a compliance standpoint because there is no record of what actually got installed. Furthermore, depending on how the Dockerfile is written, it can be quite difficult to reproduce Docker builds as sources get versioned and repositories go stale.
 
@@ -38,7 +40,7 @@ Tern helps you begin to better manage the compliance of your containers and work
 * From RUN commands retrieve packages that may be installed if the image is not buildable
 
 # Architecture
-![Arch](/uploads/04b44ce82839b61566b4b1a9714cb148/Slide1.png)
+![Arch](https://github.com/vmware/tern/blob/master/docs/img/arch.png)
 
 The input to Tern is a Dockerfile. Tern will attempt to build the Docker image using the Dockerfile. If it cannot then it will try to decipher what packages may have been installed using just the Dockerfile.
 
@@ -88,4 +90,4 @@ tern is the main executable which imports functions like report and sources. The
     * constants - constants used in the other utilities 
 
 # Contributing to Tern
-* See the [CONTRIBUTING.md]
+See the [CONTRIBUTING.md](https://github.com/vmware/tern/blob/master/CONTRIBUTING.md) to get started.
