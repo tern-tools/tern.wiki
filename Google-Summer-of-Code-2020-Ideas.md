@@ -13,7 +13,7 @@ Related issues:
 - https://github.com/vmware/tern/issues/405
 
 ## Enable language package managers (Intermediate)
-Tern needs to be able to understand how to get license information for language package managers. We will aim to enable ruby and node package managers and a stretch goal of enabling golang if that is something you want to do. This gives you an opportunity to improve the accuracy of Tern's default method of analysis and tackle some advanced Python coding along the way.
+Tern needs to be able to understand how to get license information for packages installed with language package managers. We will aim to enable ruby and node package managers and a stretch goal of enabling golang if that is something you want to do. This gives you an opportunity to improve the accuracy of Tern's default method of analysis and tackle some advanced Python coding along the way.
 
 Related issues:
 - https://github.com/vmware/tern/issues/149
@@ -24,4 +24,18 @@ The metadata for the layers in an analyzed container are stored in a cache which
 Related issues:
 - https://github.com/vmware/tern/issues/50
 
-There are other [open issues] that are available to work on. Some of these issues are proposals such as a UI to view the output Tern generates. If you're up for a challenge you can pick those issues. If you have an idea to propose, go ahead and submit it as an issue to discuss!
+There are other [open issues](https://github.com/vmware/tern/issues) available to work on. Some of these issues are proposals from the community for which there is no roadmap to implementation. If you're up for a challenge you can pick those issues. If you have an idea to propose (one such proposal is a UI to read the data Tern produces), go ahead and submit it as an issue to discuss!
+
+# Getting Started
+Development requires a Linux distro (we typically use Ubuntu) with Docker installed. Once you are ready, you can follow the [README](https://github.com/vmware/tern#getting-started-on-linux) and see if you can run Tern on a docker image of your choice. You can find images to play with on hub.docker.com.
+
+# Talk to the Tern team
+The maintainers and contributors are on a Slack channel. Follow [these instructions](https://github.com/vmware/tern/blob/master/CONTRIBUTING.md#slack-channel) to get access. Once you are in, join the channel `#tern`. We're looking forward to seeing you!
+
+Discussions on issues happen on the GitHub issues. You can also file an issue to ask a question or propose an idea you would like to work on.
+
+# How to Apply
+Instructions on how to apply are found on the [Python GSoC website](https://python-gsoc.org/#apply). Our sub-org name is "tern". Don't forget to include it your application title!
+
+# How to Apply
+
