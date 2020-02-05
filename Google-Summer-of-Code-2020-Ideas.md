@@ -37,5 +37,3 @@ Discussions on issues happen on the GitHub issues. You can also file an issue to
 # How to Apply
 Instructions on how to apply are found on the [Python GSoC website](https://python-gsoc.org/#apply). Our sub-org name is "tern". Don't forget to include it your application title!
 
-# How to Apply
-
